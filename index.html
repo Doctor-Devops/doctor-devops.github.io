@@ -1,314 +1,707 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-  <title>Doctor Devops Private Limited</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
-  <!-- Google tag (gtag.js) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doctor DevOps — AI agents for cloud operations</title>
+  <meta name="description" content="Doctor Agents learns your cloud, then works as on-call, DevOps engineer, live monitor, or toil worker. It follows principles you set, asks on Slack, and does not disrupt a live service. Doctor DevOps Private Limited, Chandigarh.">
+  <meta name="theme-color" content="#07090c">
+  <link rel="canonical" href="https://www.drdevops.net/">
+  <meta property="og:title" content="Doctor DevOps — AI agents for cloud operations">
+  <meta property="og:description" content="An agent you deploy in your cloud. It learns the estate, then works on-call, on the delivery cycle, on the live picture, or on toil — inside rules you write.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.drdevops.net/">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="assets/css/site.css" rel="stylesheet">
+  <script>document.documentElement.classList.add("js");</script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8QY1D9GN6"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-J8QY1D9GN6');
   </script>
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Source+Sans+Pro:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <link href="assets/css/variables.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/main.css" rel="stylesheet">
-
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Doctor DevOps Private Limited",
+    "url": "https://www.drdevops.net/",
+    "email": "contact@drdevops.net",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "3rd Floor, Plot No 57, Industrial Phase 1",
+      "addressLocality": "Chandigarh",
+      "postalCode": "160002",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
 </head>
-
 <body>
-
-  <!-- ======= Header ======= -->
-  <header id="header" class="header fixed-top" data-scrollto-offset="0">
-    <div class="container-fluid d-flex align-items-center justify-content-between">
-
-      <a href="index.html" class="logo d-flex align-items-center scrollto me-auto me-lg-0">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <h1>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h1>
-        <img src="assets/img/logo.png" alt="doctor-devops logo">
-        <h1> Doctor DevOps<span></span></h1>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" data-header>
+    <div class="header-bar">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo.png" alt="" width="36" height="36">
+        <span>
+          <strong>Doctor DevOps</strong>
+          <small>Private Limited</small>
+        </span>
       </a>
-
-      <nav id="navbar" class="navbar">
-        <ul>
-
-          <li class="nav-link"><a href="index.html"><span>Home</span></a>
-
-          </li>
-
-          <li><a class="nav-link scrollto" href="index.html#featured-services">Services</a></li>
-          <li><a class="nav-link scrollto" href="index.html#about">About</a></li>
-        
-          <li><a class="nav-link scrollto" href="index.html#contact">Contact</a></li>
-          <li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</li>
-        </ul>
-        <i class="bi bi-list mobile-nav-toggle d-none"></i>
-      </nav><!-- .navbar -->
-
-      <!-- <a class="btn-getstart ed scrollto" href="index.html#about"> </a> -->
-
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" data-nav aria-label="Primary">
+        <a href="#agents">Agents</a>
+        <a href="#platform">Platform</a>
+        <a href="#services">Services</a>
+        <a href="#safety">Safety</a>
+        <a class="nav-cta" href="contact.html">Contact</a>
+      </nav>
     </div>
-  </header><!-- End Header -->
-
-  <section id="hero-animated" class="hero-animated d-flex align-items-center">
-    <div class="container d-flex flex-column justify-content-center align-items-center text-center position-relative" data-aos="zoom-out">
-      <img src="assets/img/hero-carousel/hero-carousel-3.svg" class="img-fluid animated">
-      <h2><span>DevOps</span> made easy for everyone</h2>
-      <p>We are on a mission to make it easy for you to go live within no time.</p>
-      <div class="d-flex">
-        <a href="#about" class="btn-get-started scrollto">Contact Us</a>
-        <!--a href="https://www.youtube.com/watch?v=LXb3EKWsInQ" class="glightbox btn-watch-video d-flex align-items-center"><i class="bi bi-play-circle"></i><span>Watch Video</span></a-->
-      </div>
-    </div>
-  </section>
+  </header>
 
   <main id="main">
-
-    <!-- ======= Featured Services Section ======= -->
-    <section id="featured-services" class="featured-services">
-      <div class="container">
-
-        <div class="row gy-4">
-
-          <div class="col-xl-3 col-md-6 d-flex" data-aos="zoom-out">
-            <div class="service-item position-relative">
-              <div class="icon"><i class="bi bi-rocket-takeoff icon"></i></div>
-              <h4><a href="work-in-progress.html" class="stretched-link">Go Live</a></h4>
-              <p>Take your project live with our upcoming product</p>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-xl-3 col-md-6 d-flex" data-aos="zoom-out" data-aos-delay="200">
-            <div class="service-item position-relative">
-              <div class="icon"><i class="bi bi-boxes icon"></i></div>
-              <h4><a href="work-in-progress.html" class="stretched-link">Scale Up</a></h4>
-              <p>A companion of Go-live which can scale your product with in no-time</p>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-xl-3 col-md-6 d-flex" data-aos="zoom-out" data-aos-delay="400">
-            <div class="service-item position-relative">
-              <div class="icon"><i class="bi bi-fingerprint icon"></i></div>
-              <h4><a href="work-in-progress.html" class="stretched-link">Get Secured</a></h4>
-              <p>Keep your infrastructure in cloud secure with our hardened policies and complainces</p>
-            </div>
-          </div><!-- End Service Item -->
-
-          <div class="col-xl-3 col-md-6 d-flex" data-aos="zoom-out" data-aos-delay="600">
-            <div class="service-item position-relative">
-              <div class="icon"><i class="bi bi-receipt-cutoff icon"></i></div>
-              <h4><a href="work-in-progress.html" class="stretched-link">Cut the bill</a></h4>
-              <p>Save $$$ on your infrastructure bills</p>
-            </div>
-          </div><!-- End Service Item -->
-
-        </div>
-
-      </div>
-    </section><!-- End Featured Services Section -->
-
-    <!-- ======= About Section ======= -->
-    <section id="about" class="about">
-      <div class="container" data-aos="fade-up">
-
-        <div class="section-header">
-          <h2>About Us</h2>
-          <p>We are a DevOps automation and consulting company. We started with a mission to make it easy for everyone to offload the operations hazards.
-             We are developing products which allows every innovator to go live, get secured, scale up and cut the bills with just few clicks.
-             Furthermore, we aim to reduce the cloud operations time and cost for entrepreneurs at their ease.
-          </p>
-        </div>
-
-        <div class="row g-4 g-lg-5" data-aos="fade-up" data-aos-delay="200">
-
-          <div class="col-lg-5">
-            <div class="about-img">
-              <img src="assets/img/about.svg" class="img-fluid" alt="">
-            </div>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker"><span class="pulse" aria-hidden="true"></span> New product · Doctor Agents</p>
+          <h1>An agent that learns your cloud, then follows your rules.</h1>
+          <p class="lede">Deploy Doctor Agents into your own environment. Give it a few days and it learns how your services are used and how they call each other. Then run it as on-call, as a DevOps engineer, as a live monitor, or as the teammate who clears toil. You write the principles. It acknowledges them. When it needs a decision, it writes to Slack the way a person would.</p>
+          <p class="also">The <a href="#platform">platform</a> is still here — go live, scale, get secured, cut the bill — next to the consulting we already do.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="contact.html?interest=agents">Use Doctor Agents</a>
+            <a class="btn btn-ghost" href="#glimpse">See the console</a>
           </div>
-
-          <div class="col-lg-7">
-            <h3 class="pt-0 pt-lg-5">Our Mission</h3>
-
-            <!-- Tabs -->
-            <ul class="nav nav-pills mb-3">
-              <li><a class="nav-link active" data-bs-toggle="pill" href="#tab1">Products</a></li>
-              <li><a class="nav-link" data-bs-toggle="pill" href="#tab2">Services</a></li>
-            </ul><!-- End Tabs -->
-
-            <!-- Tab Content -->
-            <div class="tab-content">
-
-              <div class="tab-pane fade show active" id="tab1">
-
-                <p class="fst-italic">We aim to reduce the time and cost to go live with our in house products</p>
-
-                <div class="d-flex align-items-center mt-4">
-                  <i class="bi bi-check2"></i>
-                  <h4>Ease of Deployment</h4>
-                </div>
-                <p>While our tools taking care of making your application go live, we ensure to give you a holistic view of what's happening behind the scene. 
-                  After a successful deployment, you will be able to connect with our platform and play with deployment</p>
-                
-                <div class="d-flex align-items-center mt-4">
-                  <i class="bi bi-check2"></i>
-                  <h4>Ease of Access</h4>
-                </div>
-                <p>We also offer secure connection directly to platform where you can access all services like they are running in your local machine. Yes even DBs.</p>
-  
-                <div class="d-flex align-items-center mt-4">
-                  <i class="bi bi-check2"></i>
-                  <h4>Higher reliability and security </h4>
-                </div>
-                <p>We deploy your app on a highly reliable, robust and secure platform.</p>
-
-                
-              </div><!-- End Tab 1 Content -->
-
-              <div class="tab-pane fade show" id="tab2">
-
-                <p class="fst-italic">We offer Devops consultation and services.</p>
-
-                <div class="d-flex align-items-center mt-4">
-                  <i class="bi bi-check2"></i>
-                  <h4>Cloud Migration</h4>
-                </div>
-                <p>We offer infrastructure migration services amongst AWS, Azure and on-premise also</p>
-
-                <div class="d-flex align-items-center mt-4">
-                  <i class="bi bi-check2"></i>
-                  <h4>Cost Analysis</h4>
-                </div>
-                <p>We can do a review of your infrastructure deployment's for cost optimiztions. Consider the review free if we couldn't save $$$ for you.</p>
-
-                <div class="d-flex align-items-center mt-4">
-                  <i class="bi bi-check2"></i>
-                  <h4>Complaince Fulfillment</h4>
-                </div>
-                <p>We can assist you with infrastructure complainces such as SOC1, SOC2, HIPAA, ISO etc</p>
-
-              </div><!-- End Tab 2 Content -->
-
+          <p class="fine">There is no self-serve switch. If you want it in your cloud, start on the contact page. We deploy it with you. It does not disrupt a live service.</p>
+        </div>
+        <aside class="hero-stage" aria-label="Example of a principle the agent keeps">
+          <div class="panel rules-card">
+            <div class="card-head">
+              <span>Principles · harbor-prod</span>
+              <strong>5 held · 0 broken</strong>
             </div>
-
+            <ul class="rules">
+              <li><span>Never touch IAM users</span><em>Acknowledged</em></li>
+              <li><span>Never delete a data store</span><em>Acknowledged</em></li>
+              <li><span>Ask before a live service could feel it</span><em>Acknowledged</em></li>
+            </ul>
           </div>
+          <article class="panel slack-card">
+            <div class="card-head"><span>#oncall</span><span>Slack</span></div>
+            <div class="who"><b>Doctor</b><span>just now</span></div>
+            <p>I was about to rotate an idle key on <code>ci-deploy</code>. That means touching an IAM user, and you told me not to. So I stopped. Want the steps for your team, or should I leave it on Friday’s note?</p>
+            <footer>Waiting on you · nothing was changed</footer>
+          </article>
+        </aside>
+      </div>
+      <div class="wrap">
+        <ul class="spec">
+          <li><strong>Learns first</strong><span>A few days of watching usage and call paths before it acts.</span></li>
+          <li><strong>Your principles</strong><span>Plain-language rules. Acknowledged, then kept.</span></li>
+          <li><strong>Slack, in plain language</strong><span>When it needs you, the note sounds like a teammate.</span></li>
+          <li><strong>Live services stay up</strong><span>Every job is done so production keeps serving.</span></li>
+        </ul>
+      </div>
+    </section>
 
+    <section class="section" id="agents">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">01 — Doctor Agents</p>
+          <h2>Six ways to deploy it. One set of rules.</h2>
+          <p>Pick a role, or more than one. The principles travel with the agent. If a task would cross a line, it stops and asks. If a fix could disturb a live service, it does not ship the fix.</p>
+        </div>
+        <div class="mode-grid">
+          <article class="mode">
+            <div class="mode-top"><h3>Learn the estate</h3><span class="idx">01</span></div>
+            <p>Deploy it and leave it for a few days. It watches which services are used, how they call each other, and what a normal day looks like. It builds that map before it changes anything.</p>
+            <p class="mode-foot">First days are observation. Writes stay off.</p>
+            <p class="mode-links"><a href="#view-learn">See a glimpse</a><a href="contact.html?interest=agents">Use this</a></p>
+          </article>
+          <article class="mode">
+            <div class="mode-top"><h3>On-call engineer</h3><span class="idx">02</span></div>
+            <p>Aim it at the incidents that actually hurt. It traces the failure and fixes the painful ones — a bad setting, a crash loop, a bug it can reproduce. Code changes are patched and tested in a lower environment when you have one.</p>
+            <p class="mode-foot">Restores service. Does not take the estate down with it.</p>
+            <p class="mode-links"><a href="#view-oncall">See a glimpse</a><a href="contact.html?interest=agents">Use this</a></p>
+          </article>
+          <article class="mode">
+            <div class="mode-top"><h3>DevOps engineer</h3><span class="idx">03</span></div>
+            <p>Keeps the cycle healthy. Pipelines, environments, releases, and the practices your other services already follow. It pulls drift back into line and streamlines the path from change to production.</p>
+            <p class="mode-foot">Standard practice, applied the same way every week.</p>
+            <p class="mode-links"><a href="#view-devops">See a glimpse</a><a href="contact.html?interest=agents">Use this</a></p>
+          </article>
+          <article class="mode">
+            <div class="mode-top"><h3>Live monitor</h3><span class="idx">04</span></div>
+            <p>A running account of what is happening in your cloud. Service health, the calls between them, and what just changed. Ask it, and it answers from the estate rather than from a board you have to maintain.</p>
+            <p class="mode-foot">Live detail, in language you can forward.</p>
+            <p class="mode-links"><a href="#view-monitor">See a glimpse</a><a href="contact.html?interest=agents">Use this</a></p>
+          </article>
+          <article class="mode">
+            <div class="mode-top"><h3>Toil worker</h3><span class="idx">05</span></div>
+            <p>Clears the chores. Leftover disks, idle load balancers, stale snapshots, instances larger than their usage. It also picks up recurring bugs, writes a patch, and tests it when a lower environment is there.</p>
+            <p class="mode-foot">Waste comes off the bill. Live paths stay up.</p>
+            <p class="mode-links"><a href="#view-toil">See a glimpse</a><a href="contact.html?interest=agents">Use this</a></p>
+          </article>
+          <article class="mode">
+            <div class="mode-top"><h3>Under your principles</h3><span class="idx">06</span></div>
+            <p>You write the rules in plain language. “Never touch IAM users.” The agent says acknowledged, and means it. If a task would cross a line, it stops and sends a Slack message a teammate would actually write.</p>
+            <p class="mode-foot">Confident enough to act. Careful enough to ask.</p>
+            <p class="mode-links"><a href="#view-principles">See a glimpse</a><a href="contact.html?interest=agents">Use this</a></p>
+          </article>
+        </div>
+        <p class="section-cta"><a class="btn btn-primary" href="contact.html?interest=agents">Deploy it with us</a></p>
+      </div>
+    </section>
+
+    <section class="section band" id="glimpse">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">02 — Console</p>
+          <h2>A glimpse of the product.</h2>
+          <p>Sample estate, named harbor-prod, so you can see the shape of the console. These are not a customer’s numbers. Every view is the same agent, wearing a different role, still inside the same principles.</p>
         </div>
 
-      </div>
-    </section><!-- End About Section -->
-
-    <!-- ======= Contact Section ======= -->
-    <section id="contact" class="contact">
-      <div class="container">
-
-        <div class="section-header">
-          <h2>Contact Us</h2>
-          <p></p>
-        </div>
-
-      </div>
-      <!-- <div class="map">
-        <iframe src="https://maps.google.com/maps?q=plot57,%20industrial%20phase%20chandigarh&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed" frameborder="0" allowfullscreen></iframe>
-      </div>End Google Maps -->
-
-      <div class="container">
-
-        <div class="row">
-
-          <div class="col-md-5">
-
-            <div class="info">
-              <h3>Get in touch</h3>
-              <p></p>
-
-              <div class="info-item d-flex">
-                <i class="bi bi-geo-alt flex-shrink-0"></i>
-                <div>
-                  <h4>Location:</h4>
-                  <p>3rd Floor, Plot No 57<br> Industrial Phase 1<br> Chandigarh 160002<br>India</p>
+        <div class="console" data-console>
+          <div class="console-top">
+            <div class="traffic" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="console-url">console.drdevops.net / harbor-prod</div>
+            <div class="console-live"><span class="pulse" aria-hidden="true"></span> Safe · live services undisturbed</div>
+          </div>
+          <div class="console-body">
+            <div class="console-nav" role="tablist" aria-label="Console views">
+              <button type="button" role="tab" id="tab-monitor" data-view="monitor" aria-controls="view-monitor" aria-selected="true">Monitor <small>Live cloud</small></button>
+              <button type="button" role="tab" id="tab-oncall" data-view="oncall" aria-controls="view-oncall" aria-selected="false" tabindex="-1">On-call <small>Incident resolved</small></button>
+              <button type="button" role="tab" id="tab-devops" data-view="devops" aria-controls="view-devops" aria-selected="false" tabindex="-1">DevOps <small>Healthy cycle</small></button>
+              <button type="button" role="tab" id="tab-toil" data-view="toil" aria-controls="view-toil" aria-selected="false" tabindex="-1">Toil <small>Cleanup and patches</small></button>
+              <button type="button" role="tab" id="tab-learn" data-view="learn" aria-controls="view-learn" aria-selected="false" tabindex="-1">Learning <small>Day 2 of 4</small></button>
+              <button type="button" role="tab" id="tab-principles" data-view="principles" aria-controls="view-principles" aria-selected="false" tabindex="-1">Principles <small>Slack when it asks</small></button>
+            </div>
+            <div class="console-stage">
+              <div class="view is-active" id="view-monitor" role="tabpanel" aria-labelledby="tab-monitor">
+                <div class="view-head">
+                  <div>
+                    <h3>Live monitor · ap-south-1</h3>
+                    <p>Hot path of 8 services. 18 services in the full map. Illustrative.</p>
+                  </div>
+                  <span class="pill pill-ok">Connected</span>
                 </div>
-              </div><!-- End Info Item -->
-
-              <div class="info-item d-flex">
-                <i class="bi bi-envelope flex-shrink-0"></i>
-                <div>
-                  <h4>Email:</h4>
-                  <p>contact@drdevops.net</p>
+                <div class="meters">
+                  <div class="meter"><span>Services</span><strong>18</strong><em>watched</em></div>
+                  <div class="meter"><span>On watch</span><strong>1</strong><em>payments latency</em></div>
+                  <div class="meter"><span>Deploys</span><strong>1</strong><em>settled today</em></div>
+                  <div class="meter"><span>Principles</span><strong>5</strong><em>held</em></div>
+                </div>
+                <div class="split">
+                  <div class="block">
+                    <h4>Services</h4>
+                    <div class="table-scroll">
+                      <table class="data">
+                        <caption class="visually-hidden">Sample service health for harbor-prod</caption>
+                        <thead>
+                          <tr><th>Service</th><th class="num">SLO</th><th class="num">p95</th><th>State</th></tr>
+                        </thead>
+                        <tbody>
+                          <tr><td>edge</td><td class="num">99.99%</td><td class="num">18 ms</td><td><span class="pill pill-ok">Steady</span></td></tr>
+                          <tr><td>api</td><td class="num">99.97%</td><td class="num">46 ms</td><td><span class="pill pill-ok">Steady</span></td></tr>
+                          <tr><td>checkout</td><td class="num">99.94%</td><td class="num">121 ms</td><td><span class="pill pill-ok">Steady</span></td></tr>
+                          <tr><td>payments</td><td class="num">99.90%</td><td class="num">208 ms</td><td><span class="pill pill-watch">Watch</span></td></tr>
+                          <tr><td>workers</td><td class="num">99.95%</td><td class="num">64 ms</td><td><span class="pill pill-ok">Steady</span></td></tr>
+                          <tr><td>search</td><td class="num">99.98%</td><td class="num">37 ms</td><td><span class="pill pill-ok">Steady</span></td></tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                  <div class="block">
+                    <h4>What just happened</h4>
+                    <ul class="stream">
+                      <li><time>14:06</time><span>payments p95 stepped up 40 ms after a provider retry. Watching. No change made.</span></li>
+                      <li><time>14:02</time><span>checkout error rate back inside budget after the pool fix.</span></li>
+                      <li><time>13:58</time><span>release <code>web-7f3c</code> marked healthy.</span></li>
+                      <li><time>13:41</time><span>new call path noted: api → recommendations.</span></li>
+                      <li><time>13:12</time><span>3 idle load balancers queued for the toil runbook.</span></li>
+                    </ul>
+                  </div>
                 </div>
               </div>
 
+              <div class="view" id="view-oncall" role="tabpanel" aria-labelledby="tab-oncall">
+                <div class="view-head">
+                  <div>
+                    <h3>INC-1842 · checkout error rate</h3>
+                    <p>Opened 13:44 · resolved 14:02 · high. Sample incident.</p>
+                  </div>
+                  <span class="pill pill-ok">Resolved</span>
+                </div>
+                <div class="split">
+                  <div class="block">
+                    <h4>What the agent did</h4>
+                    <ol class="timeline">
+                      <li><span class="when">13:44</span><span class="rail" aria-hidden="true"></span><div><strong>Burn alert</strong><p>Checkout 5xx climbed out of its error budget.</p></div></li>
+                      <li><span class="when">13:46</span><span class="rail" aria-hidden="true"></span><div><strong>Traced</strong><p>Connection pool on checkout was exhausted after release <code>web-7f3c</code>. The build itself was healthy.</p></div></li>
+                      <li><span class="when">13:51</span><span class="rail" aria-hidden="true"></span><div><strong>Proved in staging</strong><p>Reproduced there. The pool ceiling was the only diff that mattered.</p></div></li>
+                      <li><span class="when">13:55</span><span class="rail" aria-hidden="true"></span><div><strong>Patched the setting</strong><p>Staging checks passed. No new build.</p></div></li>
+                      <li><span class="when">14:02</span><span class="rail" aria-hidden="true"></span><div><strong>Production, reversible</strong><p>Same setting applied. Error rate back inside budget. Told #oncall.</p></div></li>
+                    </ol>
+                  </div>
+                  <div class="block">
+                    <h4>Note to #oncall</h4>
+                    <div class="thread">
+                      <article class="msg">
+                        <header><b>Doctor</b><span>14:03</span></header>
+                        <p>Checkout is quiet again. The new release was fine — the connection pool was just too small for it. I changed that setting in staging, the checks passed, then I did the same thing in production. I didn’t ship a new build, and I didn’t restart anything else. Ping me if you want the diff.</p>
+                      </article>
+                    </div>
+                    <p class="note">Left alone: IAM, DNS, the database, and the release artifact. The fix was a reversible setting, proved one environment down.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="view" id="view-devops" role="tabpanel" aria-labelledby="tab-devops">
+                <div class="view-head">
+                  <div>
+                    <h3>Delivery cycle · this week</h3>
+                    <p>The standard you already use, applied where it had drifted. Sample.</p>
+                  </div>
+                  <span class="pill pill-ok">In cycle</span>
+                </div>
+                <div class="meters">
+                  <div class="meter"><span>Pipelines</span><strong>11</strong><em>matching the standard</em></div>
+                  <div class="meter"><span>Drift</span><strong>3</strong><em>pulled back</em></div>
+                  <div class="meter"><span>Waiting</span><strong>1</strong><em>needs you</em></div>
+                  <div class="meter"><span>Prod edits</span><strong>0</strong><em>outside the runbook</em></div>
+                </div>
+                <div class="split">
+                  <div class="block">
+                    <h4>Brought back into line</h4>
+                    <ul class="ledger">
+                      <li><span><code>search</code> shipped with no health check</span><span class="pill pill-ok">Staging proved</span></li>
+                      <li><span>Preview env left up past 3 days</span><span class="pill pill-ok">Cleaned by runbook</span></li>
+                      <li><span>Worker pipeline skipped its test job</span><span class="pill pill-ok">Restored in lower env</span></li>
+                      <li><span>Prod pipeline missing the migrate step</span><span class="pill pill-hold">Asked on Slack</span></li>
+                    </ul>
+                    <p class="note">Editing the production pipeline is outside the current principles. The lower-environment copy is ready. The agent will not touch production’s pipeline until you say so.</p>
+                  </div>
+                  <div class="block">
+                    <h4>Friday note, shortened</h4>
+                    <div class="thread">
+                      <article class="msg">
+                        <header><b>Doctor</b><span>#devops</span></header>
+                        <p>Three things were drifting, and they’re back in the shape your other services use. I proved the health check and the test job in staging. I did not edit the production pipeline — that one needs you, because the missing step is a migration hook. I can apply your lower-env version when you want. Nothing live was bounced.</p>
+                      </article>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="view" id="view-toil" role="tabpanel" aria-labelledby="tab-toil">
+                <div class="view-head">
+                  <div>
+                    <h3>Toil · this week</h3>
+                    <p>Cleanup that was detached from every live path. Illustrative savings.</p>
+                  </div>
+                  <span class="pill pill-ok">Runbook only</span>
+                </div>
+                <div class="meters">
+                  <div class="meter"><span>Removed</span><strong>24</strong><em>leftover resources</em></div>
+                  <div class="meter"><span>Run-rate</span><strong>$1,840</strong><em>a month, estimate</em></div>
+                  <div class="meter"><span>Held</span><strong>2</strong><em>asked first</em></div>
+                  <div class="meter"><span>Patches</span><strong>1</strong><em>green in staging</em></div>
+                </div>
+                <div class="split">
+                  <div class="block">
+                    <h4>Chores</h4>
+                    <ul class="ledger">
+                      <li><span>11 unattached disks</span><span class="pill pill-ok">Removed</span></li>
+                      <li><span>4 load balancers, empty for 30 days</span><span class="pill pill-ok">Removed</span></li>
+                      <li><span>9 snapshots past your retention</span><span class="pill pill-ok">Expired</span></li>
+                      <li><span>3 instances oversized vs 14 days of CPU</span><span class="pill pill-hold">Recommend only</span></li>
+                      <li><span>2 sandbox clusters, look abandoned</span><span class="pill pill-hold">Slack sent</span></li>
+                    </ul>
+                    <p class="note">Rightsizing a running instance can be felt by a live service, so it stays a recommendation until a lower environment can prove it and your principles allow the change.</p>
+                  </div>
+                  <div class="block">
+                    <h4>Recurring bug</h4>
+                    <div class="thread">
+                      <article class="msg">
+                        <header><b>Doctor</b><span>workers</span></header>
+                        <p>The retry path panics when the deadline is nil. I wrote a patch and ran it in staging. Tests passed. I have not put it on production — promoting code is outside the toil runbook unless you add that. Say if you want the patch as a pull request, or if staging is enough for your team to take from here.</p>
+                      </article>
+                    </div>
+                    <p class="note">No lower environment, no experiment on production. It would have stopped and told you the repro instead.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="view" id="view-learn" role="tabpanel" aria-labelledby="tab-learn">
+                <div class="view-head">
+                  <div>
+                    <h3>Learning · day 2 of 4</h3>
+                    <p>Observation only. The agent is mapping usage and interactions. Writes are off.</p>
+                  </div>
+                  <span class="pill pill-hold">No changes</span>
+                </div>
+                <div class="map">
+                  <svg viewBox="0 0 720 360" role="img" aria-labelledby="map-title">
+                    <title id="map-title">Service map: edge calls api. Api calls checkout, workers, search, and a new recommendations path. Checkout calls payments and orders db, read only. Workers call the queue.</title>
+                    <line class="flow-line" x1="90" y1="78" x2="230" y2="78" />
+                    <line class="flow-line" x1="230" y1="78" x2="400" y2="48" />
+                    <line class="flow-line" x1="400" y1="48" x2="575" y2="48" />
+                    <line class="flow-line" x1="230" y1="78" x2="400" y2="150" />
+                    <line class="flow-line" x1="400" y1="150" x2="575" y2="150" />
+                    <line class="flow-line" x1="230" y1="78" x2="230" y2="210" />
+                    <line class="flow-line" x1="400" y1="48" x2="400" y2="250" />
+                    <line class="flow-line dim" x1="230" y1="78" x2="400" y2="320" />
+                    <g class="node"><circle cx="90" cy="78" r="6" /><text x="90" y="100">edge</text></g>
+                    <g class="node"><circle cx="230" cy="78" r="6" /><text x="230" y="64">api</text></g>
+                    <g class="node"><circle cx="400" cy="48" r="6" /><text x="400" y="34">checkout</text></g>
+                    <g class="node"><circle cx="575" cy="48" r="6" /><text x="575" y="34">payments</text></g>
+                    <g class="node"><circle cx="400" cy="150" r="6" /><text x="400" y="172">workers</text></g>
+                    <g class="node"><circle cx="575" cy="150" r="6" /><text x="575" y="172">queue</text></g>
+                    <g class="node"><circle cx="230" cy="210" r="6" /><text x="230" y="232">search</text></g>
+                    <g class="node"><circle cx="400" cy="250" r="6" /><text x="400" y="272">orders db · read</text></g>
+                    <g class="node new"><circle cx="400" cy="320" r="6" /><text x="400" y="342">recs · seen today</text></g>
+                  </svg>
+                </div>
+                <div class="meters gap-top">
+                  <div class="meter"><span>Call paths</span><strong>42</strong><em>observed</em></div>
+                  <div class="meter"><span>Deploys watched</span><strong>3</strong><em>not touched</em></div>
+                  <div class="meter"><span>New today</span><strong>1</strong><em>api → recs</em></div>
+                  <div class="meter"><span>Writes</span><strong>0</strong><em>until you pick a role</em></div>
+                </div>
+              </div>
+
+              <div class="view" id="view-principles" role="tabpanel" aria-labelledby="tab-principles">
+                <div class="view-head">
+                  <div>
+                    <h3>Principles on this estate</h3>
+                    <p>Written by you. Acknowledged by the agent. Held on every role.</p>
+                  </div>
+                  <span class="pill pill-ok">0 broken</span>
+                </div>
+                <div class="split">
+                  <div class="block">
+                    <h4>Guidelines</h4>
+                    <ul class="rules">
+                      <li><span>Never touch IAM users</span><em>Acknowledged</em></li>
+                      <li><span>Never change production DNS</span><em>Acknowledged</em></li>
+                      <li><span>Never delete a data store</span><em>Acknowledged</em></li>
+                      <li><span>No production write outside the runbook</span><em>Acknowledged</em></li>
+                      <li><span>Ask before a live service could feel it</span><em>Acknowledged</em></li>
+                    </ul>
+                  </div>
+                  <div class="block">
+                    <h4>#oncall</h4>
+                    <div class="thread">
+                      <article class="msg">
+                        <header><b>Doctor</b><span>16:18</span></header>
+                        <p>Quick one. <code>ci-deploy</code> has an access key that has been idle for 190 days. Rotating it would mean touching an IAM user, which you told me not to do. So I didn’t. I can write the steps for you, or leave it on Friday’s note. Your call.</p>
+                      </article>
+                      <article class="msg you">
+                        <header><b>You</b><span>16:26</span></header>
+                        <p>Leave IAM to us. Friday note is enough.</p>
+                      </article>
+                      <article class="msg">
+                        <header><b>Doctor</b><span>16:26</span></header>
+                        <p>Acknowledged. I’ll keep reporting them and I won’t change them — even when they look messy.</p>
+                      </article>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
-
-          </div>
-          <div class="col-lg-7 row map">
-              <iframe src="https://maps.google.com/maps?q=doctor%20devops%20private%20limited%20chandigarh&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>
           </div>
         </div>
-
+        <p class="console-foot">Want this shape of console on your estate? <a href="contact.html?interest=agents">Tell us on the contact page</a>.</p>
       </div>
-    </section><!-- End Contact Section -->
+    </section>
 
-  </main><!-- End #main -->
+    <section class="section" id="safety">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">03 — Safety</p>
+          <h2>It does the work. It does not interrupt production to get there.</h2>
+          <p>Every role — learning, on-call, DevOps, monitor, toil — runs with the same hard rule. A live service keeps serving. If the agent cannot do the thing safely, it does not do the thing. It asks you on Slack.</p>
+        </div>
+        <div class="safety-grid">
+          <article class="guarantee">
+            <h3>How a change is allowed to happen</h3>
+            <ol>
+              <li>It learns the estate before it is allowed to write. The first days are watch-only.</li>
+              <li>A change that can be felt is proved in a lower environment when you have one. No lower environment means no experiment on production. You get the repro and the proposed patch instead.</li>
+              <li>What lands on production is reversible where it can be: a setting, a cleanup of something attached to nothing, a practice your runbook already allows.</li>
+              <li>Anything outside the principles stops. IAM users, data stores, production DNS, and whatever else you forbid stay untouched, and you hear about it in plain language.</li>
+            </ol>
+          </article>
+          <article class="guarantee">
+            <h3>You can deploy it with confidence</h3>
+            <p>The principles are not a prompt you hope it remembers. They are the boundary it acknowledges and keeps. “Never touch IAM users” is a complete instruction. The agent agrees, and then it drops the Slack note when a real task bumps into that line.</p>
+          </article>
+          <article class="guarantee">
+            <h3>The human note is part of the product</h3>
+            <p>When it needs you, it does not send a stack trace and disappear. It says what it almost did, why it stopped, and what you can do next. You answer in the thread. It treats that answer as a principle from then on.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-  <!-- ======= Footer ======= -->
-  <footer id="footer" class="footer">
+    <section class="section band" id="roadmap">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">04 — Upcoming release</p>
+          <h2>Next, it takes on migrations and compliance. Same rules.</h2>
+          <p>These are not in the product you can ask us to deploy today. When they ship, they ship inside the guidelines you already wrote. Anything outside those guidelines is a Slack question.</p>
+        </div>
+        <div class="road-grid">
+          <article class="road">
+            <p class="idx">Coming</p>
+            <h3>Compliance automation</h3>
+            <p>If you need PCI, the agent deploys the controls that sit inside its guidelines, and asks on Slack for the rest. It does not invent a control it was not allowed to apply, and it does not bolt one onto a live path that would feel it.</p>
+            <p>The same shape fits the compliance work we already do with teams — SOC 1, SOC 2, HIPAA, and ISO — when you want that handled as guarded changes instead of a checklist in a document.</p>
+          </article>
+          <article class="road">
+            <p class="idx">Coming</p>
+            <h3>Live database migrations</h3>
+            <p>Moving data while the service stays up. It will not improvise that on production. Lower environment first, principles in force, Slack if the plan leaves the runbook.</p>
+          </article>
+          <article class="road">
+            <p class="idx">Already the rule</p>
+            <h3>Nothing live gets surprised</h3>
+            <p>Upcoming work inherits the safety bar on this page. A migration or a control that cannot be applied without disrupting a live service waits.</p>
+          </article>
+        </div>
+        <p class="section-cta"><a class="btn btn-ghost" href="contact.html?interest=agents">Ask about the roadmap</a></p>
+      </div>
+    </section>
 
-    <div class="footer-legal text-center">
-      <div class="container d-flex flex-column flex-lg-row justify-content-center justify-content-lg-between align-items-center">
+    <section class="section" id="platform">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">05 — The platform</p>
+          <h2>Go live, scale, lock it down, spend less.</h2>
+          <p>Doctor Agents is the new product. Next to it is the platform for teams who want to ship, grow, and see what is actually running — without giving up reliability or a secure way in.</p>
+        </div>
+        <div class="plat-grid">
+          <article class="plat">
+            <div class="plat-top"><h3>Go live</h3><span class="idx">01</span></div>
+            <p>Take a project to production and keep a clear view of what happened behind the deployment. When it is up, you connect to the platform and work with what you shipped.</p>
+          </article>
+          <article class="plat">
+            <div class="plat-top"><h3>Scale up</h3><span class="idx">02</span></div>
+            <p>The companion to go-live. Grow the same system without reinventing how you operate it.</p>
+          </article>
+          <article class="plat">
+            <div class="plat-top"><h3>Get secured</h3><span class="idx">03</span></div>
+            <p>Hardened policies on the infrastructure, and a compliance posture your estate can stand on.</p>
+          </article>
+          <article class="plat">
+            <div class="plat-top"><h3>Cut the bill</h3><span class="idx">04</span></div>
+            <p>See where the infrastructure spend actually is, and take off what you should not be paying.</p>
+          </article>
+        </div>
+        <div class="points">
+          <article class="point">
+            <h3>A view of the work</h3>
+            <p>The tools take a deployment live. You still get the picture of what they did, and you can connect and work with it afterwards.</p>
+          </article>
+          <article class="point">
+            <h3>Access, as if it were local</h3>
+            <p>A secure connection to the services on the platform, databases included, the way you would reach them on your own machine.</p>
+          </article>
+          <article class="point">
+            <h3>A platform under the app</h3>
+            <p>Reliable, robust, and secured. The thing you ship sits on an estate built to stay up.</p>
+          </article>
+        </div>
+        <p class="section-cta"><a class="btn btn-primary" href="contact.html?interest=platform">Talk about the platform</a></p>
+      </div>
+    </section>
 
-        <div class="d-flex flex-column align-items-center align-items-lg-start">
-          <div class="copyright">
-            &copy; Copyright <strong><span>Doctor Devops Private Limited</span></strong>. All Rights Reserved
+    <section class="section band" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">06 — Services</p>
+          <h2>When you want people in the work.</h2>
+          <p>The agent does not replace a migration, a cost review, or a compliance program you would rather run with us. We still do that directly.</p>
+        </div>
+        <div class="svc-grid">
+          <article class="svc">
+            <h3>Cloud migration</h3>
+            <p>Between AWS, Azure, and on-premise. We move the estate and keep the operational shape intact.</p>
+          </article>
+          <article class="svc">
+            <h3>Cost analysis</h3>
+            <p>A review of what you have deployed. If we cannot save you money, you do not pay for the review.</p>
+          </article>
+          <article class="svc">
+            <h3>Compliance</h3>
+            <p>Help with SOC 1, SOC 2, HIPAA, and ISO. Agent-applied controls, starting with PCI, are part of the upcoming release — and anything outside the guidelines is a Slack question, not a guess.</p>
+          </article>
+        </div>
+        <p class="section-cta"><a class="btn btn-primary" href="contact.html?interest=services">Book a conversation</a></p>
+      </div>
+    </section>
+
+    <section class="section" id="deploy">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">07 — How a deployment goes</p>
+          <h2>Four steps. You stay in the loop.</h2>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <span class="idx">Step 01</span>
+            <h3>Write the principles</h3>
+            <p>What it may do. What it must never do. Plain language is enough. “Never touch IAM users” is a finished rule.</p>
+          </article>
+          <article class="step">
+            <span class="idx">Step 02</span>
+            <h3>Let it learn</h3>
+            <p>A few days in your cloud. It maps usage and interactions. It does not change anything while it is still learning.</p>
+          </article>
+          <article class="step">
+            <span class="idx">Step 03</span>
+            <h3>Choose the role</h3>
+            <p>On-call, DevOps, monitor, toil — or several. The same principles apply to all of them.</p>
+          </article>
+          <article class="step">
+            <span class="idx">Step 04</span>
+            <h3>Stay on Slack</h3>
+            <p>It acts inside the lines. When it needs a decision, you get a note a teammate could have written. You answer. It keeps that answer.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band" id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">08 — Questions</p>
+          <h2>Before you write to us.</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Does it change production on its own?</summary>
+            <p>Only inside the principles you set, and only in ways that do not disrupt a live service. A change that can be felt is proved in a lower environment when you have one. If it cannot proceed safely, it stops and asks on Slack. It does not freelance into IAM, data stores, or anything you forbade.</p>
+          </details>
+          <details>
+            <summary>What if we do not have a lower environment?</summary>
+            <p>It will not invent one, and it will not use production as the test. For a code fix it sends the repro and the patch. For anything ambiguous it asks. Cleanup still happens when the resource is detached from every live path and the runbook already allows it.</p>
+          </details>
+          <details>
+            <summary>Can we forbid specific actions?</summary>
+            <p>Yes. That is the point of the principles. The agent acknowledges each one. A task that would cross the line becomes a Slack conversation, not a silent change. Your reply is kept.</p>
+          </details>
+          <details>
+            <summary>Where does it run?</summary>
+            <p>In your cloud environment. It learns your services and the way they actually talk to each other, rather than a generic account it has never seen.</p>
+          </details>
+          <details>
+            <summary>Is PCI, or a live database migration, available now?</summary>
+            <p>Not yet. Both are in an upcoming release, and both will follow the same guidelines: apply what the agent is allowed to apply, ask on Slack for the rest, and do not disrupt a live service. SOC 1, SOC 2, HIPAA, and ISO are consulting work you can talk to us about today.</p>
+          </details>
+          <details>
+            <summary>How do we start?</summary>
+            <p>On the contact page. Tell us whether you want Doctor Agents, the platform, or consulting. There is no self-serve switch. We deploy the agent with you.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap about-grid">
+        <div class="about-copy">
+          <p class="kicker">09 — The company</p>
+          <h2>Doctor DevOps Private Limited</h2>
+          <p class="prose">We build automation for teams who want operations off the critical path. The company started so founders and platform teams could go live, stay secure, scale, and cut cloud cost without staffing a full operations desk on day one.</p>
+          <p class="prose">Doctor Agents is the next product: software that can do a careful part of that work inside your cloud, under rules you write, without taking a live service down to do it. The platform and the consulting practice stay beside it.</p>
+        </div>
+        <aside class="panel side-card">
+          <address class="address">
+            <strong>Chandigarh</strong>
+            3rd Floor, Plot No 57<br>
+            Industrial Phase 1<br>
+            Chandigarh 160002<br>
+            India
+            <p class="email-line"><a href="mailto:contact@drdevops.net">contact@drdevops.net</a></p>
+          </address>
+          <div class="map-frame">
+            <iframe title="Map showing Doctor DevOps Private Limited in Chandigarh" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=doctor%20devops%20private%20limited%20chandigarh&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>
           </div>
-          <div class="credits">
+          <p class="fine"><a href="https://maps.google.com/?q=Doctor+DevOps+Private+Limited+Chandigarh">Open the map</a></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="closer">
+      <div class="wrap">
+        <div class="closer-box">
+          <p class="kicker">Start here</p>
+          <h2>If you want this in your cloud, use the contact page.</h2>
+          <p>Tell us the estate, the principles you already know you want, and where it hurts. We deploy Doctor Agents with you. The platform and the consulting work go through the same door.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="contact.html?interest=agents">Contact us</a>
+            <a class="btn btn-ghost" href="mailto:contact@drdevops.net">contact@drdevops.net</a>
           </div>
         </div>
+      </div>
+    </section>
+  </main>
 
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <img src="assets/img/logo.png" alt="" width="36" height="36">
+            <span><strong>Doctor DevOps</strong><small>Private Limited</small></span>
+          </a>
+          <p class="blurb">AI agents and a cloud platform for teams who want reliability, a healthy delivery cycle, and a bill that matches what they actually run.</p>
+        </div>
+        <div>
+          <h2>Agents</h2>
+          <ul>
+            <li><a href="#view-learn">Learn the estate</a></li>
+            <li><a href="#view-oncall">On-call</a></li>
+            <li><a href="#view-devops">DevOps</a></li>
+            <li><a href="#view-monitor">Monitor</a></li>
+            <li><a href="#view-toil">Toil</a></li>
+            <li><a href="#view-principles">Principles</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Company</h2>
+          <ul>
+            <li><a href="#platform">Platform</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#safety">Safety</a></li>
+            <li><a href="#roadmap">Upcoming</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="contact.html?interest=agents">Use Doctor Agents</a></li>
+            <li><a href="contact.html?interest=platform">Platform</a></li>
+            <li><a href="contact.html?interest=services">Consulting</a></li>
+            <li><a href="mailto:contact@drdevops.net">contact@drdevops.net</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <span>© <span id="year">2026</span> Doctor DevOps Private Limited. All rights reserved.</span>
+        <span>Chandigarh, India</span>
       </div>
     </div>
-
-  </footer><!-- End Footer -->
-
-  <a href="#" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
-
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
-
+  </footer>
+  <script src="assets/js/site.js"></script>
+  <script>
+    var y = document.getElementById("year");
+    if (y) y.textContent = String(new Date().getFullYear());
+  </script>
 </body>
-
 </html>

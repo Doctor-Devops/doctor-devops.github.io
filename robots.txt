@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /forms/
+Disallow: /blog.html
+Disallow: /blog-details.html
+
+Sitemap: https://www.drdevops.net/sitemap.xml
